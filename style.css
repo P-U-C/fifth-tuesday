@@ -77,18 +77,34 @@ a { color: inherit; text-decoration: none; }
 .intent .goals span { padding: 8px 14px; border-radius: 999px; border: 1px solid #2A2733; font-size: 15px; }
 .intent p { color: var(--grey); margin-top: 24px; font-size: clamp(17px, 1.4vw, 20px); line-height: 1.5; max-width: 30em; }
 .intent .tint { width: 100%; overflow: hidden; border-radius: 22px; box-shadow: 0 0 0 1px rgba(255,255,255,.07); }
-/* Intention and Coach are one idea: a title and a line that say how they fit, then the two side by side,
-   joined by a line with a dot over each. */
-.intent .pair-title { font-size: clamp(34px, 4.2vw, 64px); line-height: 1; letter-spacing: -.045em; max-width: 13em; }
-.intent .pair-lead { color: #CFCCD6; margin-top: 20px; max-width: 32em; }
-.pair { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px clamp(28px, 4vw, 64px); margin-top: clamp(36px, 5vh, 56px); padding-top: 32px; border-top: 1px solid #2A2733; }
-.pair .plan { position: relative; }
-.pair .plan::before { content: ""; position: absolute; top: -38px; left: 0; width: 11px; height: 11px; border-radius: 50%; background: var(--pick); transition: background .5s ease; }
+/* Stay on course: the planned line to the goal, split into Coach's blocks, and a dot that drifts off it and is
+   brought back (course.js). Under it, Intention and Coach side by side, a few words each. */
+.course { margin-top: clamp(28px, 4vh, 44px); }
+.course svg { display: block; width: 100%; height: auto; overflow: visible; }
+.course .route { stroke: #2A2733; stroke-width: 2; stroke-dasharray: 3 7; stroke-linecap: round; }
+.course .tick { stroke: #3A3644; stroke-width: 2; stroke-linecap: round; }
+.course .trail { fill: none; stroke: var(--pick); stroke-width: 3; stroke-linecap: round; transition: opacity .6s ease; }
+.course .you { fill: var(--pick); filter: drop-shadow(0 0 8px var(--pick)); transition: opacity .6s ease; }
+.course .goal { fill: none; stroke: var(--pick); stroke-width: 3; transform-box: fill-box; transform-origin: center; }
+.course .check { fill: var(--ground); stroke: var(--pick); stroke-width: 2.5; opacity: 0; transform-box: fill-box; transform-origin: center; }
+.course .check.seen { opacity: 1; }
+.course .pulse { animation: course-pulse .9s ease-out; }
+@keyframes course-pulse { 0% { transform: scale(1); } 40% { transform: scale(1.9); } 100% { transform: scale(1); } }
+.course svg.fading .trail, .course svg.fading .you, .course svg.fading .check { opacity: 0; }
+.course-ends { display: flex; justify-content: space-between; padding: 0 1% 0 0; color: var(--grey); font-size: 14px; }
+.course-ends span:last-child { color: var(--ink); font-weight: 600; }
+.course-blocks { display: flex; padding: 0 3.75% 0 2.5%; color: var(--grey); font-size: 14px; }
+.course-blocks span { flex-basis: 0; min-width: 0; padding-left: 8px; white-space: nowrap; }
+.course-blocks span:first-child { padding-left: 0; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px clamp(28px, 4vw, 64px); margin-top: clamp(36px, 5vh, 56px); }
 .pair h3 { font-size: clamp(26px, 2.4vw, 36px); font-weight: 700; letter-spacing: -.04em; line-height: 1.05; }
-.pair h3 small { display: block; margin-top: 6px; color: var(--grey); font-size: 15px; font-weight: 500; letter-spacing: 0; }
-.pair .goals { margin-top: 18px; }
-.intent .pair p { margin-top: 18px; font-size: clamp(16px, 1.2vw, 18px); }
-@media (max-width: 720px) { .pair { grid-template-columns: 1fr; padding-top: 0; border-top: 0; } .pair .plan { padding-top: 24px; border-top: 1px solid #2A2733; } .pair .plan::before { top: -6px; } }
+.pair .goals { margin-top: 16px; }
+/* The options the animation is showing (lose fat; cut, diet break, maintain) are marked, tying the words to the line. */
+.intent .pair .goals span { color: var(--grey); }
+.intent .pair .goals span.on { border-color: var(--pick); color: var(--ink); }
+.intent .pair p { margin-top: 16px; font-size: clamp(16px, 1.2vw, 18px); }
+@media (max-width: 720px) { .pair { grid-template-columns: 1fr; } .course-blocks, .course-ends { font-size: 12px; } .course-blocks span { white-space: normal; line-height: 1.25; padding-left: 4px; } }
+@media (prefers-reduced-motion: reduce) { .course .pulse { animation: none; } }
 @media (max-width: 720px) { .intent { grid-template-columns: 1fr; } .intent .tint { max-width: 300px; justify-self: center; } }
 
 .lead p { text-wrap: balance; }
