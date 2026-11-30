@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="../style.css?v=23">
+<link rel="stylesheet" href="../style.css?v=25">
 </head>
 <body>
 <nav class="top"><a class="home" href="../">Fifth Tuesday</a><span class="top-links"><a href="../products/">Products</a><a href="../support/">Support</a></span></nav>
@@ -43,10 +43,10 @@
   </section>
 
   <section class="points wrap">
-    <div><h2>Eat</h2><p>Take a photo of what you eat, or just say it. That's the logging done.</p></div>
-    <div><h2>See the day</h2><p>What you ate against what you burned, so you know where today stands.</p></div>
-    <div><h2>See what changes</h2><p>Fat and muscle, not just weight. Your DEXA scans keep it honest.</p></div>
-    <div><h2>Train</h2><p>Log a session in a few taps and see how you've trained beside what changed.</p></div>
+    <div><h2>Log</h2><p>A photo or a sentence. Phase works out the calories and protein.</p></div>
+    <div><h2>Today</h2><p>Eaten against burned, and how long since you last ate. On your wrist too.</p></div>
+    <div><h2>Body</h2><p>Fat and lean, not just weight. Each DEXA scan corrects the estimate.</p></div>
+    <div><h2>Train</h2><p>Sets in a few taps, recorded on Apple Watch, next to what changed.</p></div>
   </section>
 
   <section class="facts wrap" aria-label="The details">
@@ -70,9 +70,30 @@
 
   <section class="intent wrap">
     <div>
-      <h2>Intention.</h2>
-      <div class="goals"><span>Maintain</span><span>Lose fat</span><span>Gain muscle</span></div>
-      <p>Pick what you're after. Phase checks your last seven days against it. When you drift, it tells you, and shows where that road goes in a week and a month.</p>
+      <h2>Stay on course.</h2>
+      <figure class="course">
+        <div class="course-ends"><span>Today</span><span>Lose fat</span></div>
+        <svg id="course" viewBox="0 26 800 108" role="img" aria-label="A line from today to the goal, lose fat, split into blocks: cut, diet break, cut, maintain. A dot follows it, drifts off and is brought back on course, with a check each week.">
+          <line class="route" x1="20" y1="80" x2="770" y2="80"/>
+          <line class="tick" x1="280" y1="68" x2="280" y2="92"/><line class="tick" x1="380" y1="68" x2="380" y2="92"/><line class="tick" x1="620" y1="68" x2="620" y2="92"/>
+          <path class="trail"/>
+          <circle class="goal" cx="770" cy="80" r="11"/>
+          <circle class="you" cx="20" cy="80" r="7"/>
+        </svg>
+        <div class="course-blocks" aria-hidden="true"><span style="flex-grow:260">Cut</span><span style="flex-grow:100">Diet break</span><span style="flex-grow:240">Cut</span><span style="flex-grow:150">Maintain</span></div>
+      </figure>
+      <div class="pair">
+        <div class="plan">
+          <h3>Intention.</h3>
+          <div class="goals"><span>Maintain</span><span class="on">Lose fat</span><span>Gain muscle</span></div>
+          <p>Where you're headed. Phase checks the last seven days against it and says when you drift.</p>
+        </div>
+        <div class="plan">
+          <h3>Coach.</h3>
+          <div class="goals"><span class="on">Cut</span><span class="on">Maintain</span><span class="on">Diet break</span><span>Build</span></div>
+          <p>The way there, in blocks with a weekly budget and an end date. Each week it checks your log against your weight. Optional.</p>
+        </div>
+      </div>
     </div>
     <span class="tint"><img src="shots/5-course.jpg" alt="Drifting: the last seven days against lose fat and gain muscle" loading="lazy"><i style="-webkit-mask-image:url(masks/5-course.png);mask-image:url(masks/5-course.png)"></i></span>
   </section>
@@ -83,5 +104,6 @@
 </main>
 <footer class="foot"><a href="../">Home</a><a href="../products/">Products</a><a href="../privacy/">Privacy</a><span>Fifth Tuesday, from P-U-C · © 2026</span></footer>
 <script src="../colour.js?v=1"></script>
+<script src="../course.js?v=1"></script>
 </body>
 </html>
