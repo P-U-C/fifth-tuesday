@@ -112,6 +112,7 @@ a { color: inherit; text-decoration: none; }
    Apple asks for at least 40px of height and clear space of a quarter of the height all round. */
 .lead-text .badge { display: block; height: max(40px, 3.1vw); width: auto; margin-top: max(28px, 2.2vw); }
 .lead-text .soon { margin-top: max(12px, .8vw); font-size: max(14px, 1vw); }
+.lead-text .soon a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--pick); text-underline-offset: 4px; }
 /* The details: plain facts under the points, a label and a line each. */
 .facts { padding-bottom: clamp(56px, 9vh, 104px); }
 .facts dl { max-width: 980px; border-top: 1px solid #1C1A24; }
@@ -233,6 +234,10 @@ a { color: inherit; text-decoration: none; }
 .see { display: inline-flex; align-items: center; min-height: 52px; margin-top: 22px; padding: 0 26px; border-radius: 999px;
        background: var(--ink); color: var(--ground); font-weight: 700; font-size: 16px; }
 .see:hover { background: var(--pick); }
+.seventy-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; margin-top: 22px; }
+.seventy-actions .see { margin-top: 0; }
+.beta-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-size: 15px; font-weight: 600;
+             text-decoration: underline; text-decoration-color: var(--pick); text-underline-offset: 4px; }
 /* What Phase does, under the card: a label and a line each, six to a grid. */
 .seventy-bridge { flex: 1 1 100%; padding-top: clamp(40px, 6vh, 64px); border-top: 1px solid var(--off); }
 .seventy-bridge h3 { font-size: clamp(28px, 3.2vw, 52px); font-weight: 700; letter-spacing: -.045em; line-height: 1; }
