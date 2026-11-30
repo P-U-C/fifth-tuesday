@@ -20,7 +20,7 @@ The website, published with GitHub Pages: **https://p-u-c.github.io/fifth-tuesda
 | --- | --- |
 | [`/`](https://p-u-c.github.io/fifth-tuesday/) | The brand: your days are not neutral, every day is a vote (try a month), the fifth Tuesday |
 | [`/products/`](https://p-u-c.github.io/fifth-tuesday/products/) | One screen: the line, a year of days as a calendar, then the three apps; then Phase, first |
-| [`/phase/`](https://p-u-c.github.io/fifth-tuesday/phase/) | Phase: screens, what it does, your colour, intention |
+| [`/phase/`](https://p-u-c.github.io/fifth-tuesday/phase/) | Phase: the line and a year of days, then what it's for in one column with the real screens, your colour, and the facts (needs, data, beta) |
 | [`/support/`](https://p-u-c.github.io/fifth-tuesday/support/) | Questions and how to reach us |
 | [`/privacy/`](https://p-u-c.github.io/fifth-tuesday/privacy/) | Phase's privacy policy |
 
