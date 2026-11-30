@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Phase — your body, day by day</title>
-<meta name="description" content="Phase is an iPhone app for your body. Take a photo of what you eat, see the day, see what's changing, and stay on course.">
+<title>Phase — see what your days add up to</title>
+<meta name="description" content="Phase shows you what your days are doing to your body. Log a meal with a photo or your voice, see where today stands, and see what the weeks add up to. iPhone and Apple Watch, in beta.">
 <meta name="theme-color" content="#06050A">
 <meta property="og:title" content="Phase">
 <meta property="og:image" content="../icons/phase.png">
@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="../style.css?v=22">
+<link rel="stylesheet" href="../style.css?v=23">
 </head>
 <body>
 <nav class="top"><a class="home" href="../">Fifth Tuesday</a><span class="top-links"><a href="../products/">Products</a><a href="../support/">Support</a></span></nav>
@@ -22,11 +22,9 @@
     <div class="lead-text">
       <span class="tint lead-icon"><img src="../icons/phase.png" alt=""><i style="-webkit-mask-image:url(masks/icon.png);mask-image:url(masks/icon.png)"></i></span>
       <h1>Phase</h1>
-      <p>Your body, day by day.</p>
-      <a class="store" href="#" aria-disabled="true" onclick="return false">
-        <span><small>Download on the</small>App Store</span>
-      </a>
-      <span class="soon">In beta. Coming soon.</span>
+      <p>Phase shows you what your days are doing to your body.</p>
+      <img class="badge" src="../icons/download-on-the-app-store.svg" width="120" height="40" alt="Download on the App Store">
+      <span class="soon">Phase is in beta. Coming to the App Store soon.</span>
     </div>
     <div class="fan" aria-label="Screens from Phase">
       <span class="tint"><img src="shots/2-progress.jpg" alt="Progress: body fat and lean, day by day"><i style="-webkit-mask-image:url(masks/2-progress.png);mask-image:url(masks/2-progress.png)"></i></span>
@@ -51,11 +49,21 @@
     <div><h2>Train</h2><p>Log a session in a few taps and see how you've trained beside what changed.</p></div>
   </section>
 
+  <section class="facts wrap" aria-label="The details">
+    <dl>
+      <div><dt>Needs</dt><dd>An iPhone on iOS 18 or later, and Apple Health. The Apple Watch app is included.</dd></div>
+      <div><dt>Your data</dt><dd>No account and no Phase servers. It stays on your phone and in Apple Health. Meal photos and words go to Apple Intelligence, on your phone or on Apple's Private Cloud Compute, or to your own AI key if you add one (Anthropic's Claude, for now). <a href="../privacy/">Privacy policy</a></dd></div>
+      <div><dt>Meals</dt><dd>Calories and macros from a photo or a sentence are estimates, not lab numbers.</dd></div>
+      <div><dt>DEXA</dt><dd>Optional. Phase works with a smart scale, or with nothing but your weight.</dd></div>
+      <div><dt>Mornings</dt><dd>If last night looks off your own normal, Phase suggests an easy day. It isn't medical advice.</dd></div>
+    </dl>
+  </section>
+
   <section class="colour wrap">
     <div class="wheel" id="wheel" role="radiogroup" aria-label="Pick a colour"></div>
     <div>
       <h2>Your <em>colour.</em></h2>
-      <p>Phase is lilac until you make it yours. Pick any colour and the whole app follows: the moon, the charts, the widgets on your Lock Screen. Try it here.</p>
+      <p>Phase is lilac until you make it yours. Pick any colour and the whole app follows, down to the widgets on your Lock Screen. Try it here.</p>
       <button class="reset" id="reset" type="button">Back to lilac</button>
     </div>
   </section>
