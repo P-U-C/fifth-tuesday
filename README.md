@@ -14,15 +14,15 @@ small vote. These apps don't lecture; they show you what you really did, so you 
 rather than by default.
 
 ## This repo
-The website, published with GitHub Pages: **https://p-u-c.github.io/fifth-tuesday/**
+The website, published with GitHub Pages at **https://fifthtuesday.com/** (the old address, p-u-c.github.io/fifth-tuesday, forwards there). The `CNAME` file holds the domain: keep it, and make sure whatever publishes the site keeps it too, or the domain comes off the site.
 
 | Page | What's on it |
 | --- | --- |
-| [`/`](https://p-u-c.github.io/fifth-tuesday/) | The brand: your days are not neutral, every day is a vote (try a month), the fifth Tuesday |
-| [`/products/`](https://p-u-c.github.io/fifth-tuesday/products/) | One screen: the line, a year of days as a calendar, then the three apps; then Phase, first |
-| [`/phase/`](https://p-u-c.github.io/fifth-tuesday/phase/) | Phase: screens, what it does, your colour, intention |
-| [`/support/`](https://p-u-c.github.io/fifth-tuesday/support/) | Questions and how to reach us |
-| [`/privacy/`](https://p-u-c.github.io/fifth-tuesday/privacy/) | Phase's privacy policy |
+| [`/`](https://fifthtuesday.com/) | The brand: your days are not neutral, every day is a vote (try a month), the fifth Tuesday |
+| [`/products/`](https://fifthtuesday.com/products/) | One screen: the line, a year of days as a calendar, then the three apps; then Phase, first |
+| [`/phase/`](https://fifthtuesday.com/phase/) | Phase: screens, what it does, your colour, intention |
+| [`/support/`](https://fifthtuesday.com/support/) | Questions and how to reach us |
+| [`/privacy/`](https://fifthtuesday.com/privacy/) | Phase's privacy policy |
 
 Plain HTML, CSS and a little JavaScript; no build step. The whole site is set in Inter, from Google Fonts. The home page is black and white (`brand.css`); the products and app pages are dark (`style.css`). The colour picker (`colour.js`) is shared by the products and Phase pages, and remembers the pick between them.
 Icons: the Fifth Tuesday pages (`/`, `/products/`) use `favicon.svg` and `favicon.png` (the circled fifth Tuesday, close up) and `icons/fifth-tuesday-180.png` (the full month) on phones; Phase's own pages (`/phase/`, `/support/`, `/privacy/`) keep the Phase icon (`icons/phase-64.png`, `icons/phase.png`). `icons/download-on-the-app-store.svg` is Apple's own "Download on the App Store" badge (US English, black), unaltered, from Apple's marketing guidelines page; use it as is and link it to the App Store listing once Phase is there.
